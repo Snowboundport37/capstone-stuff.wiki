@@ -8,7 +8,7 @@ I am Andrei Gorlitsky. This is a **team** senior capstone for Champlain College 
 
 The private source stays in the class org until credentials are stripped from git history. This wiki is the writeup. It will not deploy a lab.
 
-![banner](https://raw.githubusercontent.com/Snowboundport37/capstone-stuff/main/docs/images/banner.png)
+![banner](https://raw.githubusercontent.com/Snowboundport37/capstone-stuff/main/docs/images/banner.gif)
 
 I built this, with teammates, because manual malware cleanup in a teaching lab is slow and inconsistent. Hidden persistence (Run keys, services, tasks, leftover files) survives a casual AV pass. We wanted a repeatable path: infect an isolated VM, observe it, clean it or rebuild it from a golden image, and write down what happened.
 
@@ -70,7 +70,7 @@ The fourth clip was school-login only on YouTube. The 1080p copy lives in the pu
 
 ## Architecture in one picture
 
-![architecture](https://raw.githubusercontent.com/Snowboundport37/capstone-stuff/main/docs/images/architecture.png)
+![architecture](https://raw.githubusercontent.com/Snowboundport37/capstone-stuff/main/docs/images/architecture.gif)
 
 ```mermaid
 flowchart TD

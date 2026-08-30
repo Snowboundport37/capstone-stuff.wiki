@@ -6,7 +6,7 @@ I am one of the authors. Deployment, inventories, and a chunk of the network VMs
 
 For the original proposal (Splunk-flavored SIEM language, Dell model number, FOG imaging, sub-48-hour MTTR), see [proposal.md](Proposal). For what shipped, stay here.
 
-![architecture](https://raw.githubusercontent.com/Snowboundport37/capstone-stuff/main/docs/images/architecture.png)
+![architecture](https://raw.githubusercontent.com/Snowboundport37/capstone-stuff/main/docs/images/architecture.gif)
 
 ```mermaid
 flowchart TD
