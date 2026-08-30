@@ -39,6 +39,7 @@ Timing, without the resume inflation:
 
 - [How it works](How-it-works) — deploy, detonate, detect, clean or rebuild
 - [Architecture](Architecture)
+- [Homelab](Homelab) — the Dell/Proxmox rack and how we stood it up
 - [Detection and golden-image rebuild](Detection)
 - [Playbook catalog](Playbook-catalog)
 - [Lab roster](Lab-roster) — roles and template VMIDs only

@@ -2,12 +2,14 @@
 
 The SIEM-shaped piece in this capstone is **Velociraptor**. It is not Splunk. It is not a heavy forwarder. It is not the thing that sets `likely_infected`.
 
-Proposal language said "SIEM." Early research notes and the class tools page wander through other logos. The files in the private tree are:
+Proposal language said "SIEM." Early research notes and the [tools page](Complete-Tools-Documentation) wander through other logos. The files in the private tree are:
 
 - `playbooks/proxHost/siem/server.yaml`
 - `playbooks/proxHost/siem/agents.yaml`
 
 That naming (`siem/`) is leftover from the proposal. I am not going to rename it in a private repo I do not own. I am going to say the word Velociraptor in public so nobody interviews me about SPL.
+
+Repo copy: [docs/siem.md](https://github.com/Snowboundport37/capstone-stuff/blob/main/docs/siem.md)
 
 ## What it does in this lab
 
@@ -29,6 +31,8 @@ Isolated VLAN
 ```
 
 Zeek is network. Velociraptor is host. The PowerShell script is the automated "is this guest dirty enough to kill." Three different jobs. Combining them into "we built a SIEM" is how the proposal read. Splitting them is how the lab actually ran.
+
+See [Architecture](Architecture) and [Detection](Detection).
 
 ## What I will not publish
 

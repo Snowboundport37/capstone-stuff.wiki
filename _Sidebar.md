@@ -2,6 +2,7 @@
 - [Home](Home)
 - [How it works](How-it-works)
 - [Architecture](Architecture)
+- [Homelab](Homelab)
 - [Detection](Detection)
 - [Playbook catalog](Playbook-catalog)
 - [Lab roster](Lab-roster)

@@ -4,13 +4,15 @@ The proposal promised hash-verified restores. This is the part that actually lan
 
 It is not FOG. The proposal named FOG as an imaging option. We cloned from Proxmox templates with `qm`. The hash is how we argue the template did not drift, not how we streamed a disk over the LAN.
 
+Repo copy: [docs/integrity.md](https://github.com/Snowboundport37/capstone-stuff/blob/main/docs/integrity.md)
+
 ## Files
 
 - `baseVMs-Sha256Collection.yaml` — hash the golden templates (roles 3000–3013).
 - `asciiVMs-sha256Collection.yaml` — hash the example user clones.
 - `vm-hashes/*.json` — output.
 
-I am not publishing the hash values. A hash plus a VMID plus a timestamp from a real run is more identity than this public repo needs. The mechanism is the point.
+I am not publishing the hash values. A hash plus a VMID plus a timestamp from a real run is more identity than this wiki needs. The mechanism is the point.
 
 ## Why both playbooks
 
@@ -25,7 +27,7 @@ If we only hashed templates, we could prove "restore source is known." We could 
 3. Write `vm-hashes/*.json`.
 4. Next run, compare. Mismatch on a template is an incident for the lab, not for the guest. Mismatch on a clone after detonation is expected. Mismatch on a clone after a rebuild should disappear.
 
-We used this to argue a rebuild came from a known-good image. We did not use it as a file-integrity monitor inside the guest. The in-guest detector is a different tool ([detection.md](Detection)).
+We used this to argue a rebuild came from a known-good image. We did not use it as a file-integrity monitor inside the guest. The in-guest detector is a different tool ([Detection](Detection)).
 
 ## What a JSON file is for
 
@@ -43,3 +45,5 @@ I would check a redacted example into `samples/` if I did this again. Same gap a
 ## Honest limits
 
 Proxmox templates can move for boring reasons: a Windows update baked in, a tool installed, a convert-to-template that included a leftover ISO. A hash change is a signal to go look, not automatic proof of malware. The malware proof is the detector plus the family artifacts plus Zeek. The hash is the golden-image proof.
+
+Roster of what gets hashed: [Lab roster](Lab-roster).

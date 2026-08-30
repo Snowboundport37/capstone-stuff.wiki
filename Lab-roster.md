@@ -1,11 +1,15 @@
-# Inventory roles
+# Lab roster
 
-The private tree has two inventory files. I am documenting **roles and template VMIDs**, not contents.
+Roles and template VMIDs only. Live addresses, teammate hostnames, and the IP plan stay off this wiki.
+
+The private tree has two inventory files. I am documenting **roles**, not contents.
 
 - `inventories/hosts` — remediator and group membership. Had passwords and teammate hostnames. Not published.
 - `inventories/base-vms.ini` — golden templates by role. Had the live address plan. Not published.
 
-If I ever check in an example inventory, it will be `hosts.example` with documentation addresses, vault placeholders, and no human names. That file is not in this repo yet.
+If I ever check in an example inventory, it will be `hosts.example` with documentation addresses, vault placeholders, and no human names. That file is not in the public repo yet.
+
+Repo copy: [docs/inventories.md](https://github.com/Snowboundport37/capstone-stuff/blob/main/docs/inventories.md)
 
 ## Remediator
 
@@ -13,28 +17,28 @@ Ansible talks to the Proxmox node. That node is the remediator. Guest work is `q
 
 Semaphore uses the same inventory. I am not publishing the Semaphore URL.
 
+Hardware I will name: Dell PowerEdge rack server running Proxmox VE. Isolated malware VLAN. WAN-side bridge role: `vmbr3`.
+
 ## Golden templates
 
-These are the CIS-hardened (or at least "this is the clean disk") images we cloned from. VMID is the Proxmox template id. Role is the name we used in lab notes.
+These are the clean disks we cloned from. VMID is the Proxmox template id. Role is the name we used in lab notes.
 
-| Role | Template VMID | Job in the lab |
+| Role | Template VMID | Why it exists |
 | --- | ---: | --- |
-| `fakenet` | 3000 | Fake network services on the detonation segment. Malware that wants the internet gets a lie, not a route. |
-| `win10` | 3001 | Windows 10 golden image. Default rebuild target. |
-| `win11` | 3002 | Windows 11 golden image. Rebuild map for win11 guests. |
-| `winsrv` | 3003 | Windows Server golden image. Rebuild map for server guests. |
-| `ubusrv` | 3004 | Ubuntu server. Linux services; Velociraptor server lived on a Linux VM of this kind of role. |
-| `ubu` | 3005 | Ubuntu desktop-style guest. |
-| `rocky` | 3006 | Rocky Linux baseline. |
-| `kali` | 3007 | Offensive tools, still on the isolated side of the house. |
-| `vyos` | 3008 | Routing. Generic VyOS template. |
-| `pfsense` | 3009 | Firewall for the isolated segment. |
-| `vyos-gw` | 3010 | Gateway role, split from generic VyOS so we could clone a gateway without arguing with the DHCP box. |
+| `fakenet` | 3000 | Fake network services on the detonation segment so malware has something to talk to that is not the internet. |
+| `win10` | 3001 | Default Windows 10 golden image. Fallback rebuild target. |
+| `win11` | 3002 | Windows 11 golden image. Rebuild map: win11 guests → 3002. |
+| `winsrv` | 3003 | Windows Server golden image. Rebuild map: server guests → 3003. |
+| `ubusrv` | 3004 | Ubuntu server. Linux services, Velociraptor server candidate. |
+| `ubu` | 3005 | Ubuntu workstation-style guest. |
+| `rocky` | 3006 | Rocky Linux. Second Linux baseline. |
+| `kali` | 3007 | Offensive tooling guest, still on the isolated side. |
+| `vyos` | 3008 | Routing / lab WAN edge. |
+| `pfsense` | 3009 | Firewall on the isolated segment. |
+| `vyos-gw` | 3010 | Gateway role, separate from the generic VyOS template. |
 | `vyos-dhcp` | 3011 | DHCP for the lab segment. |
 | `zeek` | 3012 | Network monitoring on the malware VLAN. |
-| `malware` | 3013 | Dedicated detonation profile. Rebuild map for guests we named as malware boxes. |
-
-WAN-side bridge role: `vmbr3`. Naming the bridge role is fair. Naming the subnet is not, because the live plan is in git history.
+| `malware` | 3013 | Dedicated detonation profile. Rebuild map: malware guests → 3013. |
 
 ## ASCII clones
 
@@ -51,12 +55,12 @@ I will not paste group names that encode people. Conceptually the inventory had:
 
 Windows clones are what `windows-behavioral-redeploy.yaml` iterates. Network appliances are what you do not detonate on.
 
-## What will never be in this file
+## What will never be on this page
 
-- RFC1918 addresses from the lab
+- Lab RFC1918 addresses
 - VPN endpoints
 - Teammate hostnames
 - `ansible_password` / API tokens
 - Semaphore and Proxmox UI locations
 
-Those are the reason the private repo stays private. See the README section on public vs private.
+Those are the reason the private repo stays private.

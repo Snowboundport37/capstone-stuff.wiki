@@ -2,7 +2,7 @@
 
 This is the system that exists in the private tree, written so a stranger can follow it without lab passwords, teammate hostnames, or the live IP plan.
 
-I am one of the authors. Deployment, inventories, and a chunk of the network VMs are team work ([Snowboundport37](https://github.com/Snowboundport37), [seraphim](https://github.com/seraphim), [seraphimgerber](https://github.com/seraphimgerber), [ConnorEast](https://github.com/ConnorEast)). I can walk the detection and rebuild path without notes. I will not claim every YAML file.
+I am one of the authors. Deployment, inventories, and a chunk of the network VMs are team work ([Snowboundport37](https://github.com/Snowboundport37), seraphim, seraphimgerber, ConnorEast). I can walk the detection and rebuild path without notes. I will not claim every YAML file.
 
 For the original proposal (Splunk-flavored SIEM language, Dell model number, FOG imaging, sub-48-hour MTTR), see [proposal.md](Proposal). For what shipped, stay here.
 

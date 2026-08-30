@@ -2,7 +2,9 @@
 
 Defensive lab cleanup for Agent Tesla-style stealer artifacts. Isolated guests only.
 
-**This page is thinner than WannaCry and LokiBot because the playbook is thinner.** I am not going to write a long family analysis around a sketched script. The catalog would be a lie without it. The catalog would also be a lie if I made this look equal.
+**This page is thinner than [WannaCry](WannaCry) and [LokiBot](LokiBot) because the playbook is thinner.** I am not going to write a long family analysis around a sketched script. The catalog would be a lie without it. The catalog would also be a lie if I made this look equal.
+
+Repo copy: [docs/agent-tesla.md](https://github.com/Snowboundport37/capstone-stuff/blob/main/docs/agent-tesla.md)
 
 ## Files
 
@@ -26,11 +28,11 @@ That skeleton is real. The depth is not. Process names, path lists, verification
 - That we have Agent Tesla coverage comparable to the other two families
 - That this script is a generic RAT cleaner
 - That a rebuild is unnecessary if this script exits 0 (I would rebuild anyway if the detector was loud)
-- A runtime number. I have 20-90 seconds for WannaCry because we watched it. I do not have the same measured number here.
+- A runtime number. I have 20–90 seconds for WannaCry because we watched it. I do not have the same measured number here.
 
 ## When we would use it versus a rebuild
 
-If a guest was a known Agent Tesla detonation and we wanted leftover artifacts listed or roughly removed, this is the file we would call. If we wanted a clean disk, `windows-behavioral-redeploy.yaml` with `replace_infected=true` is the grown-up path and does not care which family it was.
+If a guest was a known Agent Tesla detonation and we wanted leftover artifacts listed or roughly removed, this is the file we would call. If we wanted a clean disk, `windows-behavioral-redeploy.yaml` with `replace_infected=true` is the grown-up path and does not care which family it was. See [Detection](Detection).
 
 ## Why it is still in the tree
 
