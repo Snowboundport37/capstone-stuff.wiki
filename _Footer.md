@@ -1,1 +1,1 @@
-Andrei Gorlitsky — public capstone docs. No lab credentials on this wiki.
+Andrei Gorlitsky — public capstone docs. Team project. No lab credentials on this wiki.

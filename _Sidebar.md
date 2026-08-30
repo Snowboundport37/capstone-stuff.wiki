@@ -1,14 +1,24 @@
 # Hub
 - [Home](Home)
+- [How it works](How-it-works)
 - [Architecture](Architecture)
 - [Detection](Detection)
+- [Playbook catalog](Playbook-catalog)
+- [Lab roster](Lab-roster)
+- [Integrity hashes](Integrity-hashes)
+- [Velociraptor](Velociraptor)
+
+# Families
 - [WannaCry](WannaCry)
 - [LokiBot](LokiBot)
+- [Agent Tesla](Agent-Tesla)
+
+# Proposal
 - [Proposal](Proposal)
 
 # Lab notes
 - [Ansible / Semaphore](Ansible---Semaphore)
-- [Tools](Complete-Tools-Documentation)
+- [Tools (research)](Complete-Tools-Documentation)
 - [Malware research](Malware-Research)
 - [Progress report 1](Progress-Report‐1:-ChatMock-and-n8n-Automation-Integration)
 - [Progress report 2](Progress-Report-2:-Integrated-ChatMock,-n8n,-and-Ansible-Automation-System)
