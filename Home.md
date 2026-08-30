@@ -51,6 +51,18 @@ Timing, without the resume inflation:
 
 Repo mirrors of the same facts: [README](https://github.com/Snowboundport37/capstone-stuff/blob/main/README.md) and the files under `docs/`.
 
+
+## Demo videos
+
+Public team recordings, on [Connor East's playlist](https://www.youtube.com/playlist?list=PLPkOvo_i1rSDxZFL3YeICP31tdbLC-tmu):
+
+- [Deploy student VMs script](https://www.youtube.com/watch?v=VHfKWpawOFY) (9:20)
+- [Student VM removal script](https://www.youtube.com/watch?v=MjnJpV9ePZ0) (5:41)
+- [Video evidence of usability](https://www.youtube.com/watch?v=q4kTlXVMoHI) (13:36)
+
+Those are the public ones. A fourth clip on the same playlist is private (school login). I am not embedding it.
+
+
 ---
 
 ## Architecture in one picture

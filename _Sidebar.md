@@ -23,6 +23,9 @@
 - [Progress report 1](Progress-Report‐1:-ChatMock-and-n8n-Automation-Integration)
 - [Progress report 2](Progress-Report-2:-Integrated-ChatMock,-n8n,-and-Ansible-Automation-System)
 
+# Demos
+- [YouTube playlist](https://www.youtube.com/playlist?list=PLPkOvo_i1rSDxZFL3YeICP31tdbLC-tmu)
+
 # Links
 - [Public repo](https://github.com/Snowboundport37/capstone-stuff)
 - [GitHub profile](https://github.com/Snowboundport37)
