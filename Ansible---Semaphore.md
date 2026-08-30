@@ -2,12 +2,12 @@
 
 ## Server & Login Info
 
-- Semaphore Web UI: [http://192.168.100.105:3000/](http://192.168.100.105:3000/)
+- Semaphore Web UI: `http://<semaphore-host>:3000/`
   - Login: `admin`
-  - Password: `admin`
+  - Password: set your own (do not publish it)
 - VM login credentials:
   - Username: `awx`
-  - Password: `awx`
+  - Password: set your own (do not publish it)
 
 ## System Requirements
 
@@ -77,8 +77,8 @@ ok: [localhost]
 
 ## Step 6: Add Playbooks to Semaphore
 
-1. Log into the Semaphore web UI ([http://192.168.100.105:3000/](http://192.168.100.105:3000/))
-   - Username: `admin`, Password: `admin`
+1. Log into the Semaphore web UI (`http://<semaphore-host>:3000/`)
+   - Username/password: your Semaphore login (not published)
 2. Create a Repository for `/home/awx/ansible/playbooks`
    - If using file path, make sure it's a git-initialized directory.
 3. Add Inventory `/home/awx/ansible/inventories/hosts`
